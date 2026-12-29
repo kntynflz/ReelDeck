@@ -1,2 +1,4 @@
 # ReelDeck
-ReelDeck Android APK releases for Obtainium. APK only, no source code.
+
+Este repositorio contiene únicamente APKs firmados de ReelDeck para actualización vía Obtainium, sin código fuente.
+
